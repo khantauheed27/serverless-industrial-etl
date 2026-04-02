@@ -1,0 +1,2 @@
+Only the following hive partitioning modes are supported: "AUTO", "STRINGS" and
+"CUSTOM"
